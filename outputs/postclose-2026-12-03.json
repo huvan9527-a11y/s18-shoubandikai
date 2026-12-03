@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "kind": "s18",
+  "status": "ready",
+  "count": 1,
+  "candidates": [
+    {
+      "code": "603583.XSHG",
+      "name": "捷昌驱动",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 30.64,
+      "prev_close": 30.64,
+      "money": 727250248.0,
+      "signal_date": "2026-12-03"
+    }
+  ],
+  "note": "收盘候选，仍需次日竞价/开盘条件确认；不是成交。",
+  "checked_at": "2026-12-03T18:52:50.352951+08:00",
+  "target_first_report": "17:00",
+  "phase": "update"
+}

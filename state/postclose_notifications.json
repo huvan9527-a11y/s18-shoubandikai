@@ -138,5 +138,22 @@
         "delivery": "accepted"
       }
     ]
+  },
+  "2026-12-03": {
+    "accepted": [
+      {
+        "digest": "c488b48693c084bebd7eef4699e01d3b7988c30a4a7ee4fc9d025d3b2e51703c",
+        "at": "2026-12-03T18:52:50.352951+08:00",
+        "status": "ready"
+      }
+    ],
+    "attempts": [
+      {
+        "at": "2026-12-03T18:52:50.352951+08:00",
+        "phase": "update",
+        "digest": "c488b48693c084bebd7eef4699e01d3b7988c30a4a7ee4fc9d025d3b2e51703c",
+        "delivery": "accepted"
+      }
+    ]
   }
 }
