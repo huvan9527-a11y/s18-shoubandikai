@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "attempts": [
+    {
+      "attempt": 1,
+      "attempted_at": "2026-12-04T09:26:01.710929+08:00",
+      "data_verified": true,
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "code": "603583.XSHG",
+          "name": "捷昌驱动",
+          "component": "LB",
+          "pri": 1,
+          "signal_close": 30.64,
+          "prev_close": 30.64,
+          "money": 727250248.0,
+          "signal_date": "2026-12-03",
+          "open": 29.56,
+          "gap": -0.03524804177545693,
+          "auction_prev_close": 30.64,
+          "high_limit": 33.7,
+          "low_limit": 27.58,
+          "account": "A"
+        }
+      ],
+      "message": {
+        "title": "S18 2026-12-04 09:26竞价候选 1只",
+        "desp": "S18 2026-12-04 09:26竞价候选（非成交）\n\nA仓：09:30按已核验开盘价模拟买入；B仓：按昨日已确认信号开盘模拟买入。成交记账后另行推送。\n- 603583.XSHG 捷昌驱动 LB"
+      },
+      "payload_sha256": "025ddd70f52d28f3eff0854cf3a6ad167446e6670ab54a1d25736d4185b2e93a",
+      "delivery_status": "accepted",
+      "accepted_at": "2026-12-04T09:26:03.233098+08:00"
+    }
+  ]
+}
