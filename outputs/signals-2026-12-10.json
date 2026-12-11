@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-10",
+  "previous_day": "2026-12-09",
+  "status": "scanned",
+  "data_quality": "current_constituent_reference",
+  "temperature": {
+    "ICE": false,
+    "RUN": 0,
+    "MA20": 0.01207313465870441,
+    "M_DN": 0.0,
+    "DEEP": false,
+    "FB_OK": false,
+    "LB_OK": true
+  },
+  "pool_size": 1000,
+  "history_loaded": 3408,
+  "validated_stocks": 991,
+  "omitted": [],
+  "candidates": [
+    {
+      "code": "002268.XSHE",
+      "name": "电科网安",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 22.51,
+      "prev_close": 22.51,
+      "money": 4093295194.0,
+      "signal_date": "2026-12-09"
+    },
+    {
+      "code": "002338.XSHE",
+      "name": "奥普光电",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 44.85,
+      "prev_close": 44.85,
+      "money": 402887278.0,
+      "signal_date": "2026-12-09"
+    },
+    {
+      "code": "002456.XSHE",
+      "name": "欧菲光",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 6.36,
+      "prev_close": 6.36,
+      "money": 2257526263.0,
+      "signal_date": "2026-12-09"
+    },
+    {
+      "code": "603360.XSHG",
+      "name": "百傲化学",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 11.35,
+      "prev_close": 11.35,
+      "money": 463101423.0,
+      "signal_date": "2026-12-09"
+    }
+  ],
+  "opening_candidates": [],
+  "next_session": {
+    "signal_date": "2026-12-10",
+    "candidates": [
+      {
+        "code": "002017.XSHE",
+        "name": "东信和平",
+        "component": "LB",
+        "pri": 1,
+        "signal_close": 15.8,
+        "prev_close": 15.8,
+        "money": 635569291.0,
+        "signal_date": "2026-12-10"
+      },
+      {
+        "code": "603360.XSHG",
+        "name": "百傲化学",
+        "component": "LB",
+        "pri": 1,
+        "signal_close": 12.49,
+        "prev_close": 12.49,
+        "money": 1017030680.0,
+        "signal_date": "2026-12-10"
+      }
+    ],
+    "temperature": {
+      "ICE": false,
+      "RUN": 0,
+      "MA20": 0.026989488215494406,
+      "M_DN": 0.0,
+      "DEEP": false,
+      "FB_OK": false,
+      "LB_OK": true
+    },
+    "price_source": "sina_daily_with_verified_tencent_final_quote_supplement",
+    "fb_universe": "original_plus_mainboard_nonST",
+    "fb_omitted": {
+      "603213.XSHG": "target-date bar unavailable; excluded like incomplete original-pool history"
+    }
+  },
+  "limitations": [
+    "使用当前中证1000成分及名称快照，历史被调出成分和历史ST状态无法完整还原。",
+    "市场温度使用上述可验证股票，非历史逐日完整成分；结果为参考口径，不能称为原聚宽口径的完整历史复现。",
+    "信号按历史日线和当日开盘条件筛选；不需要分钟K线，不计算撮合成交。"
+  ]
+}
