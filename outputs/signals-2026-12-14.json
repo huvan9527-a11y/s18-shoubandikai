@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-14",
+  "status": "failed_data_incomplete",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='vip.stock.finance.sina.com.cn', port=443): Read timed out. (read timeout=20)",
+  "stock_errors": {},
+  "candidates": null,
+  "opening_candidates": null
+}
