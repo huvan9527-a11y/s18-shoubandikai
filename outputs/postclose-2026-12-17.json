@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-17",
+  "kind": "s18",
+  "status": "ready",
+  "count": 1,
+  "candidates": [
+    {
+      "code": "600877.XSHG",
+      "name": "电科芯片",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 13.7,
+      "prev_close": 13.7,
+      "money": 668503515.0,
+      "signal_date": "2026-12-17"
+    }
+  ],
+  "note": "收盘候选，仍需次日竞价/开盘条件确认；不是成交。",
+  "checked_at": "2026-12-17T23:33:03.947186+08:00",
+  "target_first_report": "17:00",
+  "phase": "update"
+}

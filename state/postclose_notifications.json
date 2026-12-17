@@ -155,5 +155,22 @@
         "delivery": "accepted"
       }
     ]
+  },
+  "2026-12-17": {
+    "accepted": [
+      {
+        "digest": "ec9375b49f862f6b33e60569b0aded21d5eda93f44c8dc5d0a24ddc507292cee",
+        "at": "2026-12-17T23:33:03.947186+08:00",
+        "status": "ready"
+      }
+    ],
+    "attempts": [
+      {
+        "at": "2026-12-17T23:33:03.947186+08:00",
+        "phase": "update",
+        "digest": "ec9375b49f862f6b33e60569b0aded21d5eda93f44c8dc5d0a24ddc507292cee",
+        "delivery": "accepted"
+      }
+    ]
   }
 }
