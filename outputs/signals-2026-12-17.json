@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-17",
+  "previous_day": "2026-12-16",
+  "status": "scanned",
+  "data_quality": "current_constituent_reference",
+  "temperature": {
+    "ICE": false,
+    "RUN": 0,
+    "MA20": 0.027464525948268426,
+    "M_DN": 0.0030211480362537764,
+    "DEEP": false,
+    "FB_OK": false,
+    "LB_OK": true
+  },
+  "pool_size": 1000,
+  "history_loaded": 3409,
+  "validated_stocks": 986,
+  "omitted": [],
+  "candidates": [
+    {
+      "code": "600877.XSHG",
+      "name": "电科芯片",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 12.45,
+      "prev_close": 12.45,
+      "money": 829300743.0,
+      "signal_date": "2026-12-16"
+    }
+  ],
+  "opening_candidates": [],
+  "next_session": {
+    "signal_date": "2026-12-17",
+    "candidates": [
+      {
+        "code": "600877.XSHG",
+        "name": "电科芯片",
+        "component": "LB",
+        "pri": 1,
+        "signal_close": 13.7,
+        "prev_close": 13.7,
+        "money": 668503515.0,
+        "signal_date": "2026-12-17"
+      }
+    ],
+    "temperature": {
+      "ICE": false,
+      "RUN": 0,
+      "MA20": 0.026987722979993523,
+      "M_DN": 0.0010070493454179255,
+      "DEEP": false,
+      "FB_OK": false,
+      "LB_OK": true
+    },
+    "price_source": "sina_daily_with_verified_tencent_final_quote_supplement",
+    "fb_universe": "original_plus_mainboard_nonST",
+    "fb_omitted": {
+      "603183.XSHG": "target-date bar unavailable; excluded like incomplete original-pool history",
+      "603213.XSHG": "target-date bar unavailable; excluded like incomplete original-pool history"
+    }
+  },
+  "limitations": [
+    "使用当前中证1000成分及名称快照，历史被调出成分和历史ST状态无法完整还原。",
+    "市场温度使用上述可验证股票，非历史逐日完整成分；结果为参考口径，不能称为原聚宽口径的完整历史复现。",
+    "信号按历史日线和当日开盘条件筛选；不需要分钟K线，不计算撮合成交。"
+  ]
+}
