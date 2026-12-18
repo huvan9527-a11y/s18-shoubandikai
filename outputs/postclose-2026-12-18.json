@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-18",
+  "kind": "s18",
+  "status": "ready",
+  "count": 2,
+  "candidates": [
+    {
+      "code": "002368.XSHE",
+      "name": "太极股份",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 14.32,
+      "prev_close": 14.32,
+      "money": 932129375.0,
+      "signal_date": "2026-12-18"
+    },
+    {
+      "code": "002583.XSHE",
+      "name": "海能达",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 10.25,
+      "prev_close": 10.25,
+      "money": 223599917.0,
+      "signal_date": "2026-12-18"
+    }
+  ],
+  "note": "收盘候选，仍需次日竞价/开盘条件确认；不是成交。",
+  "checked_at": "2026-12-18T23:32:36.766402+08:00",
+  "target_first_report": "17:00",
+  "phase": "update"
+}

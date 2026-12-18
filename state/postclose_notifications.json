@@ -172,5 +172,17 @@
         "delivery": "accepted"
       }
     ]
+  },
+  "2026-12-18": {
+    "accepted": [],
+    "attempts": [
+      {
+        "at": "2026-12-18T23:32:36.766402+08:00",
+        "phase": "update",
+        "digest": "d0a45d05330067f2147cb7458b6afd8bebfbaa790ef82c54d2970ecf0b76ce9a",
+        "delivery": "failed",
+        "error_type": "HTTPError"
+      }
+    ]
   }
 }
