@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-23",
+  "previous_day": "2026-12-22",
+  "status": "scanned",
+  "data_quality": "current_constituent_reference",
+  "temperature": {
+    "ICE": true,
+    "RUN": 1,
+    "MA20": 0.004808611179994315,
+    "M_DN": 0.006048387096774193,
+    "DEEP": false,
+    "FB_OK": false,
+    "LB_OK": true
+  },
+  "pool_size": 1000,
+  "history_loaded": 3409,
+  "validated_stocks": 986,
+  "omitted": [],
+  "candidates": [
+    {
+      "code": "605118.XSHG",
+      "name": "力鼎光电",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 29.29,
+      "prev_close": 29.29,
+      "money": 711615008.0,
+      "signal_date": "2026-12-22"
+    }
+  ],
+  "opening_candidates": [],
+  "next_session": {
+    "signal_date": "2026-12-23",
+    "candidates": [
+      {
+        "code": "000795.XSHE",
+        "name": "英洛华",
+        "component": "LB",
+        "pri": 1,
+        "signal_close": 10.09,
+        "prev_close": 10.09,
+        "money": 1589851512.0,
+        "signal_date": "2026-12-23"
+      },
+      {
+        "code": "001296.XSHE",
+        "name": "长江材料",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 19.01,
+        "prev_close": 19.01,
+        "money": 154995104.0,
+        "signal_date": "2026-12-23"
+      },
+      {
+        "code": "002519.XSHE",
+        "name": "银河电子",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 4.91,
+        "prev_close": 4.91,
+        "money": 373701620.0,
+        "signal_date": "2026-12-23"
+      },
+      {
+        "code": "002584.XSHE",
+        "name": "西陇科学",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 8.36,
+        "prev_close": 8.36,
+        "money": 917769610.0,
+        "signal_date": "2026-12-23"
+      },
+      {
+        "code": "003012.XSHE",
+        "name": "东鹏控股",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 4.71,
+        "prev_close": 4.71,
+        "money": 176275815.0,
+        "signal_date": "2026-12-23"
+      },
+      {
+        "code": "003043.XSHE",
+        "name": "华亚智能",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 45.9,
+        "prev_close": 45.9,
+        "money": 333836187.0,
+        "signal_date": "2026-12-23"
+      },
+      {
+        "code": "603122.XSHG",
+        "name": "合富中国",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 10.96,
+        "prev_close": 10.96,
+        "money": 530770079.0,
+        "signal_date": "2026-12-23"
+      },
+      {
+        "code": "603578.XSHG",
+        "name": "三星新材",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 10.34,
+        "prev_close": 10.34,
+        "money": 296952251.0,
+        "signal_date": "2026-12-23"
+      }
+    ],
+    "temperature": {
+      "ICE": false,
+      "RUN": 0,
+      "MA20": -0.02148577178339861,
+      "M_DN": 0.004032258064516129,
+      "DEEP": false,
+      "FB_OK": true,
+      "LB_OK": true
+    },
+    "price_source": "sina_daily_with_verified_tencent_final_quote_supplement",
+    "fb_universe": "original_plus_mainboard_nonST",
+    "fb_omitted": {
+      "603213.XSHG": "target-date bar unavailable; excluded like incomplete original-pool history",
+      "605300.XSHG": "target-date bar unavailable; excluded like incomplete original-pool history",
+      "000656.XSHE": "target-date bar unavailable; excluded like incomplete original-pool history",
+      "002382.XSHE": "target-date bar unavailable; excluded like incomplete original-pool history"
+    }
+  },
+  "limitations": [
+    "使用当前中证1000成分及名称快照，历史被调出成分和历史ST状态无法完整还原。",
+    "市场温度使用上述可验证股票，非历史逐日完整成分；结果为参考口径，不能称为原聚宽口径的完整历史复现。",
+    "信号按历史日线和当日开盘条件筛选；不需要分钟K线，不计算撮合成交。"
+  ]
+}
