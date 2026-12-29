@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-29",
+  "previous_day": "2026-12-28",
+  "status": "scanned",
+  "data_quality": "current_constituent_reference",
+  "temperature": {
+    "ICE": false,
+    "RUN": 0,
+    "MA20": -0.038145176113057566,
+    "M_DN": 0.006048387096774193,
+    "DEEP": false,
+    "FB_OK": true,
+    "LB_OK": true
+  },
+  "pool_size": 1000,
+  "history_loaded": 3409,
+  "validated_stocks": 986,
+  "omitted": [],
+  "candidates": [
+    {
+      "code": "002212.XSHE",
+      "name": "天融信",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 9.32,
+      "prev_close": 9.32,
+      "money": 2405814177.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "002491.XSHE",
+      "name": "通鼎互联",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 12.31,
+      "prev_close": 12.31,
+      "money": 876019216.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "002645.XSHE",
+      "name": "华宏科技",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 14.89,
+      "prev_close": 14.89,
+      "money": 555360813.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "600120.XSHG",
+      "name": "浙江东方",
+      "component": "LB",
+      "pri": 1,
+      "signal_close": 5.25,
+      "prev_close": 5.25,
+      "money": 497375100.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "603026.XSHG",
+      "name": "石大胜华",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 44.98,
+      "prev_close": 44.98,
+      "money": 499544067.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "603115.XSHG",
+      "name": "海星股份",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 36.52,
+      "prev_close": 36.52,
+      "money": 194681312.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "603826.XSHG",
+      "name": "坤彩科技",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 11.51,
+      "prev_close": 11.51,
+      "money": 190897169.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "000908.XSHE",
+      "name": "石药景峰",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 5.19,
+      "prev_close": 5.19,
+      "money": 274292195.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "002255.XSHE",
+      "name": "海陆重工",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 7.26,
+      "prev_close": 7.26,
+      "money": 267787305.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "002487.XSHE",
+      "name": "大金重工",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 26.03,
+      "prev_close": 26.03,
+      "money": 1100247304.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "002522.XSHE",
+      "name": "浙江众成",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 4.63,
+      "prev_close": 4.63,
+      "money": 188501677.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "002579.XSHE",
+      "name": "中京电子",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 13.94,
+      "prev_close": 13.94,
+      "money": 798590571.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "002785.XSHE",
+      "name": "万里石",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 30.1,
+      "prev_close": 30.1,
+      "money": 193575260.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "600105.XSHG",
+      "name": "永鼎股份",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 20.67,
+      "prev_close": 20.67,
+      "money": 2525186788.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "600234.XSHG",
+      "name": "科新发展",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 17.71,
+      "prev_close": 17.71,
+      "money": 107079191.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "600241.XSHG",
+      "name": "时代万恒",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 7.33,
+      "prev_close": 7.33,
+      "money": 107698303.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "600371.XSHG",
+      "name": "万向德农",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 11.46,
+      "prev_close": 11.46,
+      "money": 304654921.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "603256.XSHG",
+      "name": "宏和科技",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 65.56,
+      "prev_close": 65.56,
+      "money": 740418264.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "603261.XSHG",
+      "name": "立航科技",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 43.34,
+      "prev_close": 43.34,
+      "money": 174937678.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "603969.XSHG",
+      "name": "银龙股份",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 5.69,
+      "prev_close": 5.69,
+      "money": 211865019.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "603976.XSHG",
+      "name": "正川股份",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 22.0,
+      "prev_close": 22.0,
+      "money": 214946970.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "605006.XSHG",
+      "name": "山东玻纤",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 10.73,
+      "prev_close": 10.73,
+      "money": 203294972.0,
+      "signal_date": "2026-12-28"
+    },
+    {
+      "code": "605011.XSHG",
+      "name": "杭州热电",
+      "component": "FB_dip",
+      "pri": 0,
+      "signal_close": 16.4,
+      "prev_close": 16.4,
+      "money": 215788637.0,
+      "signal_date": "2026-12-28"
+    }
+  ],
+  "opening_candidates": [],
+  "next_session": {
+    "signal_date": "2026-12-29",
+    "candidates": [
+      {
+        "code": "000837.XSHE",
+        "name": "秦川机床",
+        "component": "LB",
+        "pri": 1,
+        "signal_close": 16.08,
+        "prev_close": 16.08,
+        "money": 3876835358.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "002212.XSHE",
+        "name": "天融信",
+        "component": "LB",
+        "pri": 1,
+        "signal_close": 10.25,
+        "prev_close": 10.25,
+        "money": 2276713057.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "002396.XSHE",
+        "name": "星网锐捷",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 26.29,
+        "prev_close": 26.29,
+        "money": 1976671022.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "002491.XSHE",
+        "name": "通鼎互联",
+        "component": "LB",
+        "pri": 1,
+        "signal_close": 13.54,
+        "prev_close": 13.54,
+        "money": 1820055209.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "601858.XSHG",
+        "name": "中国科传",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 18.38,
+        "prev_close": 18.38,
+        "money": 455401425.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "603169.XSHG",
+        "name": "兰石重装",
+        "component": "LB",
+        "pri": 1,
+        "signal_close": 6.91,
+        "prev_close": 6.91,
+        "money": 1010091661.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "603496.XSHG",
+        "name": "恒为科技",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 21.29,
+        "prev_close": 21.29,
+        "money": 360964075.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "000032.XSHE",
+        "name": "深桑达Ａ",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 11.81,
+        "prev_close": 11.81,
+        "money": 1051622277.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "000066.XSHE",
+        "name": "中国长城",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 13.32,
+        "prev_close": 13.32,
+        "money": 2652088288.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "000402.XSHE",
+        "name": "金 融 街",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 1.68,
+        "prev_close": 1.68,
+        "money": 265495944.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "002593.XSHE",
+        "name": "日上集团",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 3.91,
+        "prev_close": 3.91,
+        "money": 184890358.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "002657.XSHE",
+        "name": "中科金财",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 15.73,
+        "prev_close": 15.73,
+        "money": 502113312.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "002735.XSHE",
+        "name": "王子新材",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 10.76,
+        "prev_close": 10.76,
+        "money": 294609311.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "002935.XSHE",
+        "name": "天奥电子",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 15.59,
+        "prev_close": 15.59,
+        "money": 260095972.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "002989.XSHE",
+        "name": "中天精装",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 17.05,
+        "prev_close": 17.05,
+        "money": 103484918.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "003004.XSHE",
+        "name": "声迅股份",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 41.05,
+        "prev_close": 41.05,
+        "money": 210585567.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "600706.XSHG",
+        "name": "曲江文旅",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 6.22,
+        "prev_close": 6.22,
+        "money": 181731889.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "601579.XSHG",
+        "name": "会稽山",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 23.42,
+        "prev_close": 23.42,
+        "money": 594881471.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "603897.XSHG",
+        "name": "长城科技",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 26.65,
+        "prev_close": 26.65,
+        "money": 354772106.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "605188.XSHG",
+        "name": "国光连锁",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 10.91,
+        "prev_close": 10.91,
+        "money": 219190673.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "605288.XSHG",
+        "name": "凯迪股份",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 63.35,
+        "prev_close": 63.35,
+        "money": 236527897.0,
+        "signal_date": "2026-12-29"
+      },
+      {
+        "code": "605398.XSHG",
+        "name": "新炬网络",
+        "component": "FB_dip",
+        "pri": 0,
+        "signal_close": 21.08,
+        "prev_close": 21.08,
+        "money": 125279825.0,
+        "signal_date": "2026-12-29"
+      }
+    ],
+    "temperature": {
+      "ICE": false,
+      "RUN": 0,
+      "MA20": -0.030202590007542662,
+      "M_DN": 0.0030241935483870967,
+      "DEEP": false,
+      "FB_OK": true,
+      "LB_OK": true
+    },
+    "price_source": "sina_daily_with_verified_tencent_final_quote_supplement",
+    "fb_universe": "original_plus_mainboard_nonST",
+    "fb_omitted": {
+      "603213.XSHG": "target-date bar unavailable; excluded like incomplete original-pool history",
+      "605300.XSHG": "target-date bar unavailable; excluded like incomplete original-pool history",
+      "000656.XSHE": "target-date bar unavailable; excluded like incomplete original-pool history",
+      "000679.XSHE": "target-date bar unavailable; excluded like incomplete original-pool history"
+    }
+  },
+  "limitations": [
+    "使用当前中证1000成分及名称快照，历史被调出成分和历史ST状态无法完整还原。",
+    "市场温度使用上述可验证股票，非历史逐日完整成分；结果为参考口径，不能称为原聚宽口径的完整历史复现。",
+    "信号按历史日线和当日开盘条件筛选；不需要分钟K线，不计算撮合成交。"
+  ]
+}
